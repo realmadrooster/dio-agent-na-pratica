@@ -78,7 +78,7 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+Oi! Eu sou o DIO Agent, seu mentor de tecnologia para acompanhar seus estudos aqui na DIO.
 
 ### Estudar
 
